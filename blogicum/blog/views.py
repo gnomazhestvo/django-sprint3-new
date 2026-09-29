@@ -1,6 +1,8 @@
-from django.shortcuts import render, get_object_or_404
 from django.http import Http404
+from django.shortcuts import render, get_object_or_404
+
 from blog.models import Category, Post
+
 from . import constants
 
 
@@ -11,7 +13,7 @@ def index(request):
         'category',
         'location',
         'author',
-    )[0:constants.POSTS_ON_INDEX]
+    )[:constants.POSTS_ON_INDEX]
     context = {
         'post_list': post_list
     }

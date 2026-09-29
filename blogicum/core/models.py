@@ -2,8 +2,6 @@ from django.db import models
 
 
 class PublishedModel(models.Model):
-    """Добавляет флаги 'is_published' и 'created_at'"""
-
     is_published = models.BooleanField(
         default=True,
         verbose_name='Опубликовано',

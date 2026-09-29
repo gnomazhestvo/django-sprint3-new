@@ -1,7 +1,9 @@
 from django.contrib.auth import get_user_model
 from django.db import models
 from django.utils import timezone
+
 from core.models import PublishedModel
+
 from . import constants
 
 
@@ -59,7 +61,7 @@ class Post(PublishedModel):
         verbose_name_plural = 'Публикации'
 
     def __str__(self):
-        return self.title[:constants.ADMIN_NAME_LENGTH]
+        return self.title
 
 
 class Category (PublishedModel):
@@ -84,7 +86,7 @@ class Category (PublishedModel):
         verbose_name_plural = 'Категории'
 
     def __str__(self):
-        return self.title[:constants.ADMIN_NAME_LENGTH]
+        return self.title
 
 
 class Location(PublishedModel):
@@ -98,4 +100,4 @@ class Location(PublishedModel):
         verbose_name_plural = 'Местоположения'
 
     def __str__(self):
-        return self.name[:constants.ADMIN_NAME_LENGTH]
+        return self.name
